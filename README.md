@@ -24,11 +24,11 @@ Schematics for Serial output:<br>
 
 ## Sample program "max7219" displays on MAX7219 8 digits LED Display.
 Schematics for MAX7219:<br>
-<img src="fmeasureespmax7219.png">
+<img src="fmeasureespMAX7219.png">
 
 ## Sample program "lcd_st7032" displays on ST7032 16x2 LCD Display.
 Schematics for ST7032:<br>
-<img src="fmeasureesplcd_st7032.png">
+<img src="fmeasureesplcd7032.png">
 
 ## Sample program "oled" displays on 128x64 OLED.
 Libraries: Tiny4kOLED<br>
