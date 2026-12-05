@@ -1,0 +1,15 @@
+# classes
+
+# instances
+PeriodCount	KEYWORD1
+
+# methods
+begin	KEYWORD2
+read	KEYWORD2
+end	KEYWORD2
+timeout	KEYWORD2
+available	KEYWORD2
+freqcount	KEYWORD2
+measure_time	KEYWORD2
+pulse_test	KEYWORD2
+setTargetCycles	KEYWORD2
