@@ -4,7 +4,7 @@ Reciprocal Frequency Counter Library for ESP32
 This counts the input pulse by PCNT up to estimated frequency count and measures the time period by MCPWM capture.
 The capture timing is managed by the software interrupt.  So, the Frequency accuracy can only be guaranteed up to maximum of 200 kHz.
 
-This is accurate than https://github.com/siliconvalley4066/FreqCountESPgate for lower frequency.
+This achieves higher accuracy than https://github.com/siliconvalley4066/FreqCountESPgate in the low frequency range.
 
 ## Specifications:
 - Available gate time is 1 milli-second to 53.687 seconds.
